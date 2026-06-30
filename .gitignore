@@ -1,0 +1,40 @@
+# Python cache & build files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+uniloan.egg-info/
+build/
+dist/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & Linting
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local/IDE Configs
+.vscode/
+.idea/
+.claude/
+
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+
+# Temporary/Archive Files
+*.zip
+*.tar.gz
+*.tgz
+
+# OS specific files
+.DS_Store
+Thumbs.db

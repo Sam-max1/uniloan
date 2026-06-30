@@ -1,0 +1,35 @@
+# index_config/entity_graph_config.yaml
+# Neo4j entity graph (Long-Term Memory). Populated only via the
+# memory_manager.py promotion path — never written directly by an agent.
+database: neo4j
+node_labels:
+  - Borrower
+  - Guarantor
+  - BusinessEntity
+  - Collateral
+  - PriorDefault
+relationship_types:
+  - guarantees    # Guarantor -> Borrower
+  - owns          # Borrower/Guarantor -> BusinessEntity
+  - defaulted_on  # Borrower/Guarantor -> PriorDefault
+  - secured_by    # BusinessEntity -> Collateral
+constraints:
+  - label: Borrower
+    property: entity_id
+    type: unique
+  - label: Guarantor
+    property: entity_id
+    type: unique
+  - label: BusinessEntity
+    property: entity_id
+    type: unique
+deduplication:
+  match_on:
+    - entity_type
+    - name
+    - attributes.ein
+  similarity_threshold: 0.92
+promotion_gate:
+  requires_approval_role: compliance_officer
+  min_confidence: 0.85
+  min_corroborating_cases: 2

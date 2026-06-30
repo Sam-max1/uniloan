@@ -1,0 +1,26 @@
+Section 7(a)(1) Eligibility
+A small business is eligible for a 7(a) loan if it operates for profit, is engaged in or proposes to do business in the United States, has reasonable owner equity to invest, and has used alternative financial resources before seeking financial assistance. Internal Policy requires verification of business registration in the state of operation before underwriting proceeds.
+
+Section 7(a)(2) Maximum Loan Amount
+The maximum loan amount under the 7(a) program is $5,000,000. Loans below $50,000 should be evaluated as microloans, and loans below $500,000 may qualify for the SBA Express program with expedited review timelines.
+
+Section 7(a)(3) Use of Proceeds
+Eligible uses of proceeds include working capital, equipment purchase, real estate purchase, business expansion, and refinancing of qualifying existing debt. Proceeds may not be used for speculation, lending, or to pay off a creditor in a position to sustain a loss.
+
+Section 7(a)(4) Required Documentation
+A complete application requires a business financial statement no older than 90 days, a personal financial statement for any owner with 20 percent or greater ownership, and a statement of the intended use of proceeds consistent with the stated loan purpose. Missing documentation must be flagged before any decision is rendered.
+
+Section 7(a)(5) Real Estate Secured Loans
+Loans secured primarily by commercial real estate require an appraisal consistent with USPAP standards and a minimum loan-to-value ratio determination prior to approval. Real estate loans exceeding $1,000,000 require Internal Policy Section 9 escalation review regardless of risk score.
+
+Section 7(a)(6) Refinancing
+An existing debt may be refinanced under this program only if the original debt was used for an eligible business purpose and refinancing provides a demonstrable benefit to the borrower, such as a lower interest rate or improved repayment terms.
+
+Section Express(1) Express Loan Program
+The SBA Express program permits expedited review for loans up to $500,000. Express loans are disqualified if the borrower has a default of record within the preceding seven years.
+
+Internal Policy Section 9.2 Mandatory Escalation Conditions
+Any application meeting one or more of the following conditions must be escalated to a human underwriter rather than auto-decided: stated business jurisdiction is missing or invalid, requested loan term is zero or unspecified, requested amount exceeds program maximums, a prior default is found on record for the borrower or any guarantor, or the system's overall decision confidence falls below the configured escalation threshold.
+
+Section Microloan(1) Microloan Program
+Microloans up to $50,000 are available for working capital and inventory purposes. Microloans carry a streamlined documentation requirement relative to standard 7(a) loans but remain subject to the same prior-default disqualification standard.

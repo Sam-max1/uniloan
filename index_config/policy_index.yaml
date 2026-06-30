@@ -1,0 +1,25 @@
+# index_config/policy_index.yaml
+# LTM vector index for policy manuals and regulatory text (Qdrant).
+collection_name: uniloan_policy_index
+embedding_model: voyage-3-large
+embedding_dim: 1024
+distance_metric: cosine
+chunking:
+  strategy: semantic_clause_boundary
+  max_chunk_chars: 1800
+  overlap_chars: 200
+hybrid_search:
+  enabled: true
+  sparse_method: bm25
+  fusion: reciprocal_rank_fusion
+  rrf_k: 60
+metadata_filters_allowed:
+  - jurisdiction
+  - hierarchy_level
+  - product_type
+  - clause_id
+  - access_tier
+reranking:
+  enabled: true
+  top_k_candidates: 25
+  top_k_reranked: 6

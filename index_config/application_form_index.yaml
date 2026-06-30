@@ -1,0 +1,21 @@
+# index_config/application_form_index.yaml
+# Ephemeral, case-scoped index for a single application's parsed form
+# fields. Not part of Long-Term Memory — lives alongside working memory
+# for the duration of one case, then is discarded (the case summary, not
+# this index, is what persists to episodic memory).
+collection_name: uniloan_case_scratch  # namespaced per case_id at write time
+embedding_model: voyage-3-large
+embedding_dim: 1024
+distance_metric: cosine
+chunking:
+  strategy: fixed_field_aligned
+  max_chunk_chars: null  # not applicable; one chunk per field
+hybrid_search:
+  enabled: false  # exact field lookup, not semantic search
+metadata_filters_allowed:
+  - field_name
+  - pii_flag
+  - access_tier
+reranking:
+  enabled: false  # Term Extractor needs the named field, not a ranked list
+ttl_seconds: 3600  # matches working memory eviction policy
